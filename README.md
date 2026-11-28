@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="assets/banner.svg?v=2" alt="Hiro — Information Security" width="100%">
+  <img src="assets/banner.svg?v=3" alt="Hiro — Information Security" width="100%">
 </div>
 
 <div align="center">
