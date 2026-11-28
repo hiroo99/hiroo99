@@ -3,7 +3,7 @@
 <img src="assets/banner.svg" alt="Hiro - Defensor da Rede" width="100%" />
 
 <a href="https://github.com/hiroo99">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=17&pause=1400&color=FFE81F&center=true&vCenter=true&width=700&lines=Há+muito+tempo,+num+SOC+não+tão+distante...;Defendendo+caixas+de+entrada+contra+o+Império+do+phishing;Aprendendo+o+lado+ofensivo+para+defender+melhor;Que+os+logs+estejam+com+você" alt="crawl" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=17&pause=1400&color=FFE81F&center=true&vCenter=true&width=700&lines=H%C3%A1+muito+tempo%2C+num+SOC+n%C3%A3o+t%C3%A3o+distante...;Defendendo+caixas+de+entrada+contra+o+Imp%C3%A9rio+do+phishing;Aprendendo+o+lado+ofensivo+para+defender+melhor;Que+os+logs+estejam+com+voc%C3%AA" alt="crawl" />
 </a>
 
 <br/>
