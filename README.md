@@ -20,37 +20,29 @@
 | **Callsign** | Hiro |
 | **Rank** | Information Security Intern |
 | **Sector** | Belém, Brazil |
-| **Specialty** | Email security · monitoring · automation |
+| **Discipline** | Defensive security, with offensive practice |
 | **Objective** | Learn the offensive side to defend better |
 
-> Most attacks still walk in through the front door: a convincing email.
-> That is where my work starts, and from there it reaches outward into
-> monitoring, identity and automation.
+> Security work is mostly judgement under incomplete information: deciding
+> what a signal means, what it costs to be wrong, and what to do before
+> anyone else has noticed. That is the part I am training for.
 
 ---
 
 <h3>
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/icons/trajectory-dark.svg"><img src="assets/icons/trajectory-light.svg" width="19" align="center"></picture>
-&nbsp;&nbsp;Trajectory
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/icons/focus-dark.svg"><img src="assets/icons/focus-light.svg" width="19" align="center"></picture>
+&nbsp;&nbsp;Focus
 </h3>
 
-```mermaid
-flowchart LR
-    A([Service Desk]) --> B([Infrastructure<br/>and ITSM])
-    B --> C([Email<br/>Security])
-    C --> D([SOC and<br/>Automation])
-    D --> E([Offensive<br/>Security])
-    E -.-> F{{Mastery}}
+**Detection &amp; Response** — read the signal, judge the blast radius, act before it spreads.
 
-    style A fill:#0d1117,stroke:#30363D,color:#7D8590
-    style B fill:#0d1117,stroke:#30363D,color:#7D8590
-    style C fill:#1C1A10,stroke:#F0C14B,color:#F0C14B
-    style D fill:#0d1117,stroke:#30363D,color:#7D8590
-    style E fill:#0d1117,stroke:#30363D,color:#7D8590
-    style F fill:#0d1117,stroke:#484F58,color:#6E7681,stroke-dasharray: 4 4
-```
+**Identity &amp; Access** — conditional access, risky sign-ins, least privilege that people can live with.
 
-<sub>The gold node marks where I am now. The dashed one is the destination.</sub>
+**Security Automation** — turn the work that repeats into playbooks, so attention goes where it is needed.
+
+**Infrastructure Hardening** — servers, endpoints and network kept boring on purpose.
+
+**Offensive Practice** — labs and CTFs, because you cannot defend a path you have never walked.
 
 ---
 
@@ -61,7 +53,7 @@ flowchart LR
 
 |  |  |
 |---|---|
-| **Defence** | ![](https://img.shields.io/badge/-Cisco_ESA-21262D?style=flat-square&labelColor=F0C14B) ![](https://img.shields.io/badge/-Entra_ID-21262D?style=flat-square&labelColor=F0C14B) ![](https://img.shields.io/badge/-Wazuh-21262D?style=flat-square&labelColor=F0C14B) ![](https://img.shields.io/badge/-Wireshark-21262D?style=flat-square&labelColor=F0C14B) |
+| **Defence** | ![](https://img.shields.io/badge/-Wazuh-21262D?style=flat-square&labelColor=F0C14B) ![](https://img.shields.io/badge/-Wireshark-21262D?style=flat-square&labelColor=F0C14B) ![](https://img.shields.io/badge/-Entra_ID-21262D?style=flat-square&labelColor=F0C14B) ![](https://img.shields.io/badge/-Cisco_ESA-21262D?style=flat-square&labelColor=F0C14B) |
 | **Offence** | ![](https://img.shields.io/badge/-Kali-21262D?style=flat-square&labelColor=F0C14B) ![](https://img.shields.io/badge/-Nmap-21262D?style=flat-square&labelColor=F0C14B) ![](https://img.shields.io/badge/-Metasploit-21262D?style=flat-square&labelColor=F0C14B) |
 | **Automation** | ![](https://img.shields.io/badge/-Power_Automate-21262D?style=flat-square&labelColor=F0C14B) ![](https://img.shields.io/badge/-SharePoint-21262D?style=flat-square&labelColor=F0C14B) ![](https://img.shields.io/badge/-Teams-21262D?style=flat-square&labelColor=F0C14B) |
 | **Lab** | ![](https://img.shields.io/badge/-VirtualBox-21262D?style=flat-square&labelColor=F0C14B) ![](https://img.shields.io/badge/-Windows_Server-21262D?style=flat-square&labelColor=F0C14B) ![](https://img.shields.io/badge/-Linux-21262D?style=flat-square&labelColor=F0C14B) |
@@ -74,8 +66,8 @@ flowchart LR
 </h3>
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/proficiency-dark.svg">
-  <img src="assets/proficiency-light.svg" alt="Proficiency by discipline" width="100%">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/proficiency-dark.svg?v=2">
+  <img src="assets/proficiency-light.svg?v=2" alt="Proficiency by discipline" width="100%">
 </picture>
 
 ---
@@ -100,7 +92,7 @@ flowchart LR
 &nbsp;&nbsp;Doctrine
 </h3>
 
-1. **Phishing is the front door.** Treat every suspicious message as evidence.
+1. **Assume something already got through.** The second line of defence is the one that counts.
 2. **You cannot defend what you have never attacked.** Study both sides.
 3. **Automated it twice?** Turn it into a playbook.
 4. **Write it down.** Today's incident is tomorrow's knowledge.
