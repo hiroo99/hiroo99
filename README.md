@@ -1,159 +1,136 @@
 <div align="center">
+  <img src="assets/banner.svg" alt="Hiro — Information Security" width="100%">
+</div>
 
-<img src="assets/banner.svg" alt="Hiro - Defensor da Rede" width="100%" />
-
-<a href="https://github.com/hiroo99">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=17&pause=1400&color=FFE81F&center=true&vCenter=true&width=700&lines=H%C3%A1+muito+tempo%2C+num+SOC+n%C3%A3o+t%C3%A3o+distante...;Defendendo+caixas+de+entrada+contra+o+Imp%C3%A9rio+do+phishing;Aprendendo+o+lado+ofensivo+para+defender+melhor;Que+os+logs+estejam+com+voc%C3%AA" alt="crawl" />
-</a>
-
-<br/>
-
-![Views](https://komarev.com/ghpvc/?username=hiroo99&color=FFE81F&style=flat-square&label=VISITANTES+NA+BASE&labelColor=03050c)
-![Rank](https://img.shields.io/badge/rank-padawan-4fc3f7?style=flat-square&labelColor=03050c)
-![Lado](https://img.shields.io/badge/lado-blue%20team-FFE81F?style=flat-square&labelColor=03050c)
-
+<div align="center">
+  <img src="https://komarev.com/ghpvc/?username=hiroo99&style=flat-square&color=F0C14B&label=TRANSMISSIONS+RECEIVED&labelColor=21262D">
+  <img src="https://img.shields.io/badge/-blue_team-21262D?style=flat-square&labelColor=F0C14B">
+  <img src="https://img.shields.io/badge/-in_training-21262D?style=flat-square&labelColor=F0C14B">
 </div>
 
 ---
 
-## 📡 Ficha do Piloto
+<h3>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/icons/identity-dark.svg"><img src="assets/icons/identity-light.svg" width="19" align="center"></picture>
+&nbsp;&nbsp;Identity
+</h3>
 
-| | |
+|  |  |
 |---|---|
-| **Nome** | Hiro |
-| **Posto** | Estagiário de Segurança da Informação |
-| **Base** | Belém, Brasil |
-| **Especialidade** | Segurança de e-mail, monitoramento e automação |
-| **Missão atual** | Aprender ofensiva para defender melhor |
+| **Callsign** | Hiro |
+| **Rank** | Information Security Intern |
+| **Sector** | Belém, Brazil |
+| **Specialty** | Email security · monitoring · automation |
+| **Objective** | Learn the offensive side to defend better |
 
-> Trabalho com TI há tempo suficiente para saber que a maior parte dos ataques entra pela porta da frente: um e-mail convincente. Por isso minha base é segurança de e-mail, e daí expando para SOC, identidade e automação.
+> Most attacks still walk in through the front door: a convincing email.
+> That is where my work starts, and from there it reaches outward into
+> monitoring, identity and automation.
 
 ---
 
-## 🗺️ Rota em Hiperespaço
+<h3>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/icons/trajectory-dark.svg"><img src="assets/icons/trajectory-light.svg" width="19" align="center"></picture>
+&nbsp;&nbsp;Trajectory
+</h3>
 
 ```mermaid
 flowchart LR
-    A([Service Desk]) --> B([Infraestrutura<br/>e ITSM])
-    B --> C([Segurança<br/>de e-mail])
-    C --> D([SOC e<br/>automação])
-    D --> E([Red team<br/>e pentest])
-    E -.-> F{{Mestre}}
-    style A fill:#0b1020,stroke:#4fc3f7,color:#fff
-    style B fill:#0b1020,stroke:#4fc3f7,color:#fff
-    style C fill:#0b1020,stroke:#FFE81F,color:#FFE81F
-    style D fill:#0b1020,stroke:#4fc3f7,color:#fff
-    style E fill:#0b1020,stroke:#4fc3f7,color:#fff
-    style F fill:#0b1020,stroke:#888,color:#aaa,stroke-dasharray: 4 4
+    A([Service Desk]) --> B([Infrastructure<br/>and ITSM])
+    B --> C([Email<br/>Security])
+    C --> D([SOC and<br/>Automation])
+    D --> E([Offensive<br/>Security])
+    E -.-> F{{Mastery}}
+
+    style A fill:#0d1117,stroke:#30363D,color:#7D8590
+    style B fill:#0d1117,stroke:#30363D,color:#7D8590
+    style C fill:#1C1A10,stroke:#F0C14B,color:#F0C14B
+    style D fill:#0d1117,stroke:#30363D,color:#7D8590
+    style E fill:#0d1117,stroke:#30363D,color:#7D8590
+    style F fill:#0d1117,stroke:#484F58,color:#6E7681,stroke-dasharray: 4 4
 ```
 
-Estou no ponto amarelo. O resto do trajeto está sendo percorrido.
+<sub>The gold node marks where I am now. The dashed one is the destination.</sub>
 
 ---
 
-## 🧰 Hangar (arsenal)
+<h3>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/icons/arsenal-dark.svg"><img src="assets/icons/arsenal-light.svg" width="19" align="center"></picture>
+&nbsp;&nbsp;Arsenal
+</h3>
 
-<details open>
-<summary><b>🛡️ Escudos defletores: defesa</b></summary>
-<br/>
-
-![Cisco](https://img.shields.io/badge/Cisco%20ESA-049fd9?style=flat-square&logo=cisco&logoColor=white)
-![Entra](https://img.shields.io/badge/Entra%20ID-0078D4?style=flat-square&logo=microsoft&logoColor=white)
-![Wazuh](https://img.shields.io/badge/Wazuh-005571?style=flat-square&logo=wazuh&logoColor=white)
-![Wireshark](https://img.shields.io/badge/Wireshark-1679A7?style=flat-square&logo=wireshark&logoColor=white)
-
-</details>
-
-<details>
-<summary><b>⚔️ Sabre de treino: ofensiva (estudos)</b></summary>
-<br/>
-
-![Kali](https://img.shields.io/badge/Kali-557C94?style=flat-square&logo=kalilinux&logoColor=white)
-![Nmap](https://img.shields.io/badge/Nmap-0E83CD?style=flat-square&logo=nmap&logoColor=white)
-![Metasploit](https://img.shields.io/badge/Metasploit-2086C9?style=flat-square&logo=metasploit&logoColor=white)
-
-</details>
-
-<details>
-<summary><b>🤖 Droides de apoio: automação</b></summary>
-<br/>
-
-![Power Automate](https://img.shields.io/badge/Power%20Automate-0066FF?style=flat-square&logo=powerautomate&logoColor=white)
-![SharePoint](https://img.shields.io/badge/SharePoint-0078D4?style=flat-square&logo=microsoftsharepoint&logoColor=white)
-![Teams](https://img.shields.io/badge/Teams-6264A7?style=flat-square&logo=microsoftteams&logoColor=white)
-
-</details>
-
-<details>
-<summary><b>🧪 Simulador: laboratório</b></summary>
-<br/>
-
-![VirtualBox](https://img.shields.io/badge/VirtualBox-183A61?style=flat-square&logo=virtualbox&logoColor=white)
-![Windows Server](https://img.shields.io/badge/Windows%20Server-0078D4?style=flat-square&logo=windows&logoColor=white)
-![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black)
-
-</details>
+|  |  |
+|---|---|
+| **Defence** | ![](https://img.shields.io/badge/-Cisco_ESA-21262D?style=flat-square&labelColor=F0C14B) ![](https://img.shields.io/badge/-Entra_ID-21262D?style=flat-square&labelColor=F0C14B) ![](https://img.shields.io/badge/-Wazuh-21262D?style=flat-square&labelColor=F0C14B) ![](https://img.shields.io/badge/-Wireshark-21262D?style=flat-square&labelColor=F0C14B) |
+| **Offence** | ![](https://img.shields.io/badge/-Kali-21262D?style=flat-square&labelColor=F0C14B) ![](https://img.shields.io/badge/-Nmap-21262D?style=flat-square&labelColor=F0C14B) ![](https://img.shields.io/badge/-Metasploit-21262D?style=flat-square&labelColor=F0C14B) |
+| **Automation** | ![](https://img.shields.io/badge/-Power_Automate-21262D?style=flat-square&labelColor=F0C14B) ![](https://img.shields.io/badge/-SharePoint-21262D?style=flat-square&labelColor=F0C14B) ![](https://img.shields.io/badge/-Teams-21262D?style=flat-square&labelColor=F0C14B) |
+| **Lab** | ![](https://img.shields.io/badge/-VirtualBox-21262D?style=flat-square&labelColor=F0C14B) ![](https://img.shields.io/badge/-Windows_Server-21262D?style=flat-square&labelColor=F0C14B) ![](https://img.shields.io/badge/-Linux-21262D?style=flat-square&labelColor=F0C14B) |
 
 ---
 
-## 🎖️ Nível de Domínio
+<h3>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/icons/proficiency-dark.svg"><img src="assets/icons/proficiency-light.svg" width="19" align="center"></picture>
+&nbsp;&nbsp;Proficiency
+</h3>
 
-> Autoavaliação honesta. Barras mudam conforme eu evoluo.
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/proficiency-dark.svg">
+  <img src="assets/proficiency-light.svg" alt="Proficiency by discipline" width="100%">
+</picture>
 
-| Área | Rank | Progresso |
+---
+
+<h3>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/icons/missions-dark.svg"><img src="assets/icons/missions-light.svg" width="19" align="center"></picture>
+&nbsp;&nbsp;Missions
+</h3>
+
+| Mission | Objective | Status |
 |---|---|---|
-| Segurança de e-mail | Cavaleiro | `██████████░░` 80% |
-| Suporte e ITSM | Mestre | `███████████░` 90% |
-| Automação (Power Platform) | Cavaleiro | `█████████░░░` 70% |
-| Identidade e Acesso (Entra) | Padawan+ | `██████░░░░░░` 50% |
-| SOC e monitoramento | Padawan | `█████░░░░░░░` 40% |
-| Pentest e ofensiva | Iniciado | `███░░░░░░░░░` 25% |
+| **Central Shield** | Open-source SOC built on Wazuh, OpenVAS and Shuffle | In progress |
+| **Auto-Block** | IP reputation and blocking through FortiAnalyzer playbooks | In progress |
+| **Training Ground** | Home lab: Windows Server 2019, Kali, Metasploitable | Active |
+| **Outer Rim** | AWS and cloud fundamentals | Studying |
+| **Field Service SaaS** | [Academic project](https://github.com/hiroo99/Projeto-SAAS-Assistencia-Tecnica) | Shipped |
 
 ---
 
-## 🚀 Diário de Missões
+<h3>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/icons/doctrine-dark.svg"><img src="assets/icons/doctrine-light.svg" width="19" align="center"></picture>
+&nbsp;&nbsp;Doctrine
+</h3>
 
-| Missão | Objetivo | Status |
-|---|---|---|
-| **Operação Escudo Central** | SOC open source com Wazuh, OpenVAS e Shuffle | 🟡 em andamento |
-| **Bloqueio Automático** | Reputação e bloqueio de IP por playbooks do FortiAnalyzer | 🟡 em andamento |
-| **Arena de Treino** | Lab com Windows Server 2019, Kali e Metasploitable | 🟢 ativo |
-| **Tatooine Cloud** | Estudos de AWS e fundamentos de nuvem | 🔵 estudando |
-| **Assistência Técnica SaaS** | [Projeto acadêmico](https://github.com/hiroo99/Projeto-SAAS-Assistencia-Tecnica) | 🟢 publicado |
-
----
-
-## 📜 Código do Defensor
-
-1. Phishing é o ponto de entrada. Trate cada e-mail suspeito como evidência.
-2. Quem não sabe atacar não entende o que defende. Estude os dois lados.
-3. Automatizou duas vezes? Vire playbook.
-4. Documente. O incidente de hoje é o conhecimento de amanhã.
-5. Nunca pare de aprender.
+1. **Phishing is the front door.** Treat every suspicious message as evidence.
+2. **You cannot defend what you have never attacked.** Study both sides.
+3. **Automated it twice?** Turn it into a playbook.
+4. **Write it down.** Today's incident is tomorrow's knowledge.
+5. **Never stop learning.**
 
 ---
 
-## 📈 Registro de Voo
+<h3>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/icons/telemetry-dark.svg"><img src="assets/icons/telemetry-light.svg" width="19" align="center"></picture>
+&nbsp;&nbsp;Telemetry
+</h3>
 
 <div align="center">
-
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=hiroo99&show_icons=true&border_color=1b2a49&bg_color=03050c&title_color=FFE81F&icon_color=4fc3f7&text_color=c9d6ee&count_private=true" />
-<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=hiroo99&layout=compact&border_color=1b2a49&bg_color=03050c&title_color=FFE81F&text_color=c9d6ee" />
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=hiroo99&bg_color=03050c&color=FFE81F&line=4fc3f7&point=FFFFFF&area=true&hide_border=true" width="95%" />
-
+  <img height="150" src="https://github-readme-stats.vercel.app/api?username=hiroo99&show_icons=true&hide_title=true&hide_border=true&bg_color=00000000&icon_color=F0C14B&text_color=7D8590&count_private=true">
+  <img height="150" src="https://github-readme-stats.vercel.app/api/top-langs/?username=hiroo99&layout=compact&hide_title=true&hide_border=true&bg_color=00000000&text_color=7D8590">
 </div>
 
 ---
 
-## 📨 Abrir Canal de Comunicação
+<h3>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/icons/comms-dark.svg"><img src="assets/icons/comms-light.svg" width="19" align="center"></picture>
+&nbsp;&nbsp;Comms
+</h3>
 
 <div align="center">
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/SEU_USUARIO)
-[![TryHackMe](https://img.shields.io/badge/TryHackMe-212C42?style=for-the-badge&logo=tryhackme&logoColor=white)](https://tryhackme.com/p/SEU_USUARIO)
-[![Email](https://img.shields.io/badge/Email-03050c?style=for-the-badge&logo=gmail&logoColor=FFE81F)](mailto:SEU_EMAIL)
+[![LinkedIn](https://img.shields.io/badge/-LinkedIn-21262D?style=flat-square&labelColor=F0C14B)](https://www.linkedin.com/in/SEU_USUARIO)
+[![TryHackMe](https://img.shields.io/badge/-TryHackMe-21262D?style=flat-square&labelColor=F0C14B)](https://tryhackme.com/p/SEU_USUARIO)
+[![Email](https://img.shields.io/badge/-Email-21262D?style=flat-square&labelColor=F0C14B)](mailto:kylber.seki10@gmail.com)
 
-<sub>Fim da transmissão. Mantenha seus logs por perto.</sub>
+<sub>End of transmission. Keep your logs close.</sub>
 
 </div>
