@@ -56,7 +56,7 @@
 
 |  |  |
 |---|---|
-| **Defence** | ![](https://img.shields.io/badge/-Wazuh-1C2947?style=flat-square&labelColor=C8402F) ![](https://img.shields.io/badge/-Wireshark-1C2947?style=flat-square&labelColor=C8402F) ![](https://img.shields.io/badge/-Entra_ID-1C2947?style=flat-square&labelColor=C8402F) ![](https://img.shields.io/badge/-Cisco_ESA-1C2947?style=flat-square&labelColor=C8402F) |
+| **Defence** | ![](https://img.shields.io/badge/-Wazuh-1C2947?style=flat-square&labelColor=C8402F) ![](https://img.shields.io/badge/-Wireshark-1C2947?style=flat-square&labelColor=C8402F) ![](https://img.shields.io/badge/-Microsoft_Defender-1C2947?style=flat-square&labelColor=C8402F) ![](https://img.shields.io/badge/-Cisco-1C2947?style=flat-square&labelColor=C8402F) |
 | **Offence** | ![](https://img.shields.io/badge/-Kali-1C2947?style=flat-square&labelColor=C8402F) ![](https://img.shields.io/badge/-Nmap-1C2947?style=flat-square&labelColor=C8402F) ![](https://img.shields.io/badge/-Metasploit-1C2947?style=flat-square&labelColor=C8402F) |
 | **Automation** | ![](https://img.shields.io/badge/-Power_Automate-1C2947?style=flat-square&labelColor=C8402F) ![](https://img.shields.io/badge/-SharePoint-1C2947?style=flat-square&labelColor=C8402F) ![](https://img.shields.io/badge/-Teams-1C2947?style=flat-square&labelColor=C8402F) |
 | **Lab** | ![](https://img.shields.io/badge/-VirtualBox-1C2947?style=flat-square&labelColor=C8402F) ![](https://img.shields.io/badge/-Windows_Server-1C2947?style=flat-square&labelColor=C8402F) ![](https://img.shields.io/badge/-Linux-1C2947?style=flat-square&labelColor=C8402F) |
