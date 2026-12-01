@@ -1,11 +1,19 @@
 <div align="center">
-  <img src="assets/px/banner.svg" alt="Hiro — Information Security" width="100%">
+  <img src="assets/px/banner.svg?v=2" alt="Hiro — Information Security" width="100%">
 </div>
 
 <div align="center">
   <img src="https://komarev.com/ghpvc/?username=hiroo99&style=flat-square&color=C8402F&label=VISITORS&labelColor=1C2947">
   <img src="https://img.shields.io/badge/-blue_team-1C2947?style=flat-square&labelColor=C8402F">
   <img src="https://img.shields.io/badge/-in_training-1C2947?style=flat-square&labelColor=C8402F">
+</div>
+
+<div align="center">
+  <img src="assets/px/sakura.svg" width="150" alt="Sakura tree in the wind">
+  &nbsp;&nbsp;&nbsp;
+  <img src="assets/px/bamboo.svg" width="150" alt="Bamboo grove in the wind">
+  &nbsp;&nbsp;&nbsp;
+  <img src="assets/px/pond.svg" width="150" alt="Koi pond">
 </div>
 
 ---
