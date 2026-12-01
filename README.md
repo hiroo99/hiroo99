@@ -3,8 +3,8 @@
 </div>
 
 <div align="center">
-  <img src="https://img.shields.io/badge/-blue_team-1C2947?style=flat-square&labelColor=C8402F">
-  <img src="https://img.shields.io/badge/-in_training-1C2947?style=flat-square&labelColor=C8402F">
+  <img src="https://img.shields.io/badge/-blue_team-1C2947?style=flat-square&labelColor=C8402F" alt="Blue team">
+  <img src="https://img.shields.io/badge/-in_training-1C2947?style=flat-square&labelColor=C8402F" alt="In training">
 </div>
 
 ---
@@ -18,9 +18,9 @@
 |---|---|
 | **Name** | Hiro |
 | **Rank** | Information Security Intern |
-| **Province** | Belém, Brazil |
-| **Discipline** | Defensive security, with offensive practice |
-| **Objective** | Learn the offensive side to defend better |
+| **Based in** | Belém, Pará, Brazil |
+| **Discipline** | Defensive security |
+| **Objective** | Move from support into full-time security operations |
 
 > Security work is mostly judgement under incomplete information: deciding
 > what a signal means, what it costs to be wrong, and what to do before
@@ -56,10 +56,10 @@
 
 |  |  |
 |---|---|
-| **Defence** | ![](https://img.shields.io/badge/-Wazuh-1C2947?style=flat-square&labelColor=C8402F) ![](https://img.shields.io/badge/-Wireshark-1C2947?style=flat-square&labelColor=C8402F) ![](https://img.shields.io/badge/-Microsoft_Defender-1C2947?style=flat-square&labelColor=C8402F) ![](https://img.shields.io/badge/-Cisco-1C2947?style=flat-square&labelColor=C8402F) |
-| **Offence** | ![](https://img.shields.io/badge/-Kali-1C2947?style=flat-square&labelColor=C8402F) ![](https://img.shields.io/badge/-Nmap-1C2947?style=flat-square&labelColor=C8402F) ![](https://img.shields.io/badge/-Metasploit-1C2947?style=flat-square&labelColor=C8402F) |
-| **Automation** | ![](https://img.shields.io/badge/-Power_Automate-1C2947?style=flat-square&labelColor=C8402F) ![](https://img.shields.io/badge/-SharePoint-1C2947?style=flat-square&labelColor=C8402F) ![](https://img.shields.io/badge/-Teams-1C2947?style=flat-square&labelColor=C8402F) |
-| **Lab** | ![](https://img.shields.io/badge/-VirtualBox-1C2947?style=flat-square&labelColor=C8402F) ![](https://img.shields.io/badge/-Windows_Server-1C2947?style=flat-square&labelColor=C8402F) ![](https://img.shields.io/badge/-Linux-1C2947?style=flat-square&labelColor=C8402F) |
+| **Defence** | ![Wazuh](https://img.shields.io/badge/-Wazuh-1C2947?style=flat-square&labelColor=C8402F) ![Wireshark](https://img.shields.io/badge/-Wireshark-1C2947?style=flat-square&labelColor=C8402F) ![Microsoft Defender](https://img.shields.io/badge/-Microsoft_Defender-1C2947?style=flat-square&labelColor=C8402F) ![Cisco](https://img.shields.io/badge/-Cisco-1C2947?style=flat-square&labelColor=C8402F) |
+| **Offence** | ![Kali Linux](https://img.shields.io/badge/-Kali-1C2947?style=flat-square&labelColor=C8402F) ![Nmap](https://img.shields.io/badge/-Nmap-1C2947?style=flat-square&labelColor=C8402F) ![Metasploit](https://img.shields.io/badge/-Metasploit-1C2947?style=flat-square&labelColor=C8402F) |
+| **Automation** | ![Power Automate](https://img.shields.io/badge/-Power_Automate-1C2947?style=flat-square&labelColor=C8402F) ![SharePoint](https://img.shields.io/badge/-SharePoint-1C2947?style=flat-square&labelColor=C8402F) ![Microsoft Teams](https://img.shields.io/badge/-Teams-1C2947?style=flat-square&labelColor=C8402F) |
+| **Lab** | ![VirtualBox](https://img.shields.io/badge/-VirtualBox-1C2947?style=flat-square&labelColor=C8402F) ![Windows Server](https://img.shields.io/badge/-Windows_Server-1C2947?style=flat-square&labelColor=C8402F) ![Linux](https://img.shields.io/badge/-Linux-1C2947?style=flat-square&labelColor=C8402F) |
 
 ---
 
@@ -89,7 +89,7 @@
 | **Central Shield** | Open-source SOC built on Wazuh, OpenVAS and Shuffle | In progress |
 | **Auto-Block** | IP reputation and blocking through FortiAnalyzer playbooks | In progress |
 | **Training Ground** | Home lab: Windows Server 2019, Kali, Metasploitable | Active |
-| **Outer Rim** | AWS and cloud fundamentals | Studying |
+| **Cloud Foundations** | AWS and cloud fundamentals | Studying |
 | **Field Service SaaS** | [Academic project](https://github.com/hiroo99/Projeto-SAAS-Assistencia-Tecnica) | Shipped |
 
 ---
@@ -116,10 +116,10 @@
 &nbsp;&nbsp;Telemetry &nbsp;<sub>記録</sub>
 </h3>
 
-<div align="center">
-  <img height="150" src="https://github-readme-stats.vercel.app/api?username=hiroo99&show_icons=true&hide_title=true&hide_border=true&bg_color=00000000&icon_color=C8A96A&text_color=8C8577&count_private=true">
-  <img height="150" src="https://github-readme-stats.vercel.app/api/top-langs/?username=hiroo99&layout=compact&hide_title=true&hide_border=true&bg_color=00000000&text_color=8C8577">
-</div>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/px/telemetry-dark.svg">
+  <img src="assets/px/telemetry-light.svg" alt="Repository telemetry" width="100%">
+</picture>
 
 ---
 
