@@ -3,10 +3,11 @@
 </div>
 
 <div align="center">
-  <img src="https://komarev.com/ghpvc/?username=hiroo99&style=flat-square&color=C8402F&label=VISITORS&labelColor=1C2947">
   <img src="https://img.shields.io/badge/-blue_team-1C2947?style=flat-square&labelColor=C8402F">
   <img src="https://img.shields.io/badge/-in_training-1C2947?style=flat-square&labelColor=C8402F">
 </div>
+
+---
 
 <h3>
 <img src="assets/px/hanko.svg" width="20" align="center" alt="">
