@@ -8,16 +8,6 @@
   <img src="https://img.shields.io/badge/-in_training-1C2947?style=flat-square&labelColor=C8402F">
 </div>
 
-<div align="center">
-  <img src="assets/px/sakura.svg" width="150" alt="Sakura tree in the wind">
-  &nbsp;&nbsp;&nbsp;
-  <img src="assets/px/bamboo.svg" width="150" alt="Bamboo grove in the wind">
-  &nbsp;&nbsp;&nbsp;
-  <img src="assets/px/pond.svg" width="150" alt="Koi pond">
-</div>
-
----
-
 <h3>
 <img src="assets/px/hanko.svg" width="20" align="center" alt="">
 &nbsp;&nbsp;Identity &nbsp;<sub>名乗り</sub>
@@ -54,6 +44,10 @@
 
 ---
 
+<div align="center">
+  <img src="assets/px/sakura.svg?v=2" width="170" alt="Sakura tree in the wind">
+</div>
+
 <h3>
 <img src="assets/px/katana.svg" width="20" align="center" alt="">
 &nbsp;&nbsp;Arsenal &nbsp;<sub>武具</sub>
@@ -79,6 +73,10 @@
 </picture>
 
 ---
+
+<div align="center">
+  <img src="assets/px/bamboo.svg?v=2" width="170" alt="Bamboo grove in the wind">
+</div>
 
 <h3>
 <img src="assets/px/scroll.svg" width="20" align="center" alt="">
@@ -107,6 +105,10 @@
 5. **Never stop learning.**
 
 ---
+
+<div align="center">
+  <img src="assets/px/pond.svg?v=2" width="170" alt="Koi pond">
+</div>
 
 <h3>
 <img src="assets/px/lantern.svg" width="20" align="center" alt="">
