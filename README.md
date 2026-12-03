@@ -3,14 +3,14 @@
 </div>
 
 <div align="center">
-  <img src="https://img.shields.io/badge/-blue_team-1C2947?style=flat-square&labelColor=C8402F" alt="Blue team">
-  <img src="https://img.shields.io/badge/-in_training-1C2947?style=flat-square&labelColor=C8402F" alt="In training">
+  <img src="assets/badges/blue-team.svg" alt="Blue team" height="30">
+  <img src="assets/badges/in-training.svg" alt="In training" height="30">
 </div>
 
 ---
 
 <h3>
-<img src="assets/px/hanko.svg" width="20" align="center" alt="">
+<img src="assets/px/hanko.svg?v=2" width="20" align="center" alt="">
 &nbsp;&nbsp;Identity &nbsp;<sub>名乗り</sub>
 </h3>
 
@@ -29,7 +29,7 @@
 ---
 
 <h3>
-<img src="assets/px/torii.svg" width="20" align="center" alt="">
+<img src="assets/px/torii.svg?v=2" width="20" align="center" alt="">
 &nbsp;&nbsp;The Way &nbsp;<sub>道</sub>
 </h3>
 
@@ -50,27 +50,27 @@
 </div>
 
 <h3>
-<img src="assets/px/katana.svg" width="20" align="center" alt="">
+<img src="assets/px/katana.svg?v=2" width="20" align="center" alt="">
 &nbsp;&nbsp;Arsenal &nbsp;<sub>武具</sub>
 </h3>
 
 |  |  |
 |---|---|
-| **Defence** | ![Wazuh](https://img.shields.io/badge/-Wazuh-1C2947?style=flat-square&labelColor=C8402F) ![Wireshark](https://img.shields.io/badge/-Wireshark-1C2947?style=flat-square&labelColor=C8402F) ![Microsoft Defender](https://img.shields.io/badge/-Microsoft_Defender-1C2947?style=flat-square&labelColor=C8402F) ![Cisco](https://img.shields.io/badge/-Cisco-1C2947?style=flat-square&labelColor=C8402F) |
-| **Offence** | ![Kali Linux](https://img.shields.io/badge/-Kali-1C2947?style=flat-square&labelColor=C8402F) ![Nmap](https://img.shields.io/badge/-Nmap-1C2947?style=flat-square&labelColor=C8402F) ![Metasploit](https://img.shields.io/badge/-Metasploit-1C2947?style=flat-square&labelColor=C8402F) |
-| **Automation** | ![Power Automate](https://img.shields.io/badge/-Power_Automate-1C2947?style=flat-square&labelColor=C8402F) ![SharePoint](https://img.shields.io/badge/-SharePoint-1C2947?style=flat-square&labelColor=C8402F) ![Microsoft Teams](https://img.shields.io/badge/-Teams-1C2947?style=flat-square&labelColor=C8402F) |
-| **Lab** | ![VirtualBox](https://img.shields.io/badge/-VirtualBox-1C2947?style=flat-square&labelColor=C8402F) ![Windows Server](https://img.shields.io/badge/-Windows_Server-1C2947?style=flat-square&labelColor=C8402F) ![Linux](https://img.shields.io/badge/-Linux-1C2947?style=flat-square&labelColor=C8402F) |
+| **Defence** | <img src="assets/badges/wazuh.svg" alt="Wazuh" height="30"> <img src="assets/badges/wireshark.svg" alt="Wireshark" height="30"> <img src="assets/badges/microsoft-defender.svg" alt="Microsoft Defender" height="30"> <img src="assets/badges/cisco.svg" alt="Cisco" height="30"> |
+| **Offence** | <img src="assets/badges/kali.svg" alt="Kali Linux" height="30"> <img src="assets/badges/nmap.svg" alt="Nmap" height="30"> <img src="assets/badges/metasploit.svg" alt="Metasploit" height="30"> |
+| **Automation** | <img src="assets/badges/power-automate.svg" alt="Power Automate" height="30"> <img src="assets/badges/sharepoint.svg" alt="SharePoint" height="30"> <img src="assets/badges/teams.svg" alt="Microsoft Teams" height="30"> |
+| **Lab** | <img src="assets/badges/virtualbox.svg" alt="VirtualBox" height="30"> <img src="assets/badges/windows-server.svg" alt="Windows Server" height="30"> <img src="assets/badges/linux.svg" alt="Linux" height="30"> |
 
 ---
 
 <h3>
-<img src="assets/px/fuji.svg" width="20" align="center" alt="">
+<img src="assets/px/fuji.svg?v=2" width="20" align="center" alt="">
 &nbsp;&nbsp;Proficiency &nbsp;<sub>段位</sub>
 </h3>
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/px/rank-dark.svg">
-  <img src="assets/px/rank-light.svg" alt="Rank by discipline" width="100%">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/px/rank-dark.svg?v=2">
+  <img src="assets/px/rank-light.svg?v=2" alt="Rank by discipline" width="100%">
 </picture>
 
 ---
@@ -80,7 +80,7 @@
 </div>
 
 <h3>
-<img src="assets/px/scroll.svg" width="20" align="center" alt="">
+<img src="assets/px/scroll.svg?v=2" width="20" align="center" alt="">
 &nbsp;&nbsp;Missions &nbsp;<sub>任務</sub>
 </h3>
 
@@ -95,7 +95,7 @@
 ---
 
 <h3>
-<img src="assets/px/kabuto.svg" width="20" align="center" alt="">
+<img src="assets/px/kabuto.svg?v=2" width="20" align="center" alt="">
 &nbsp;&nbsp;Doctrine &nbsp;<sub>武士道</sub>
 </h3>
 
@@ -112,28 +112,28 @@
 </div>
 
 <h3>
-<img src="assets/px/lantern.svg" width="20" align="center" alt="">
+<img src="assets/px/lantern.svg?v=2" width="20" align="center" alt="">
 &nbsp;&nbsp;Telemetry &nbsp;<sub>記録</sub>
 </h3>
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/px/telemetry-dark.svg">
-  <img src="assets/px/telemetry-light.svg" alt="Repository telemetry" width="100%">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/px/telemetry-dark.svg?v=2">
+  <img src="assets/px/telemetry-light.svg?v=2" alt="Repository telemetry" width="100%">
 </picture>
 
 ---
 
 <h3>
-<img src="assets/px/crane.svg" width="20" align="center" alt="">
+<img src="assets/px/crane.svg?v=2" width="20" align="center" alt="">
 &nbsp;&nbsp;Comms &nbsp;<sub>文</sub>
 </h3>
 
 <div align="center">
 
-[![LinkedIn](https://img.shields.io/badge/-LinkedIn-1C2947?style=flat-square&labelColor=C8402F)](https://www.linkedin.com/in/SEU_USUARIO)
-[![TryHackMe](https://img.shields.io/badge/-TryHackMe-1C2947?style=flat-square&labelColor=C8402F)](https://tryhackme.com/p/SEU_USUARIO)
-[![Email](https://img.shields.io/badge/-Email-1C2947?style=flat-square&labelColor=C8402F)](mailto:kylber.seki10@gmail.com)
+<a href="https://www.linkedin.com/in/SEU_USUARIO"><img src="assets/badges/linkedin.svg" alt="LinkedIn" height="30"></a>
+<a href="https://tryhackme.com/p/SEU_USUARIO"><img src="assets/badges/tryhackme.svg" alt="TryHackMe" height="30"></a>
+<a href="mailto:kylber.seki10@gmail.com"><img src="assets/badges/email.svg" alt="Email" height="30"></a>
 
-<sub>終 &nbsp;·&nbsp; End of transmission.</sub>
+<sub>一期一会 &nbsp;·&nbsp; ichi-go ichi-e</sub>
 
 </div>
