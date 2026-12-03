@@ -46,7 +46,7 @@
 ---
 
 <div align="center">
-  <img src="assets/px/sakura.svg?v=2" width="170" alt="Sakura tree in the wind">
+  <img src="assets/px/sakura-v3.svg?v=3" width="170" alt="Sakura tree in the wind">
 </div>
 
 <h3>
