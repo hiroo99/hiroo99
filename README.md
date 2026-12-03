@@ -46,7 +46,7 @@
 ---
 
 <div align="center">
-  <img src="assets/px/sakura-v3.svg?v=3" width="170" alt="Sakura tree in the wind">
+  <img src="assets/px/sakura-v3.svg?v=4" width="170" alt="Sakura tree in the wind">
 </div>
 
 <h3>
@@ -76,7 +76,7 @@
 ---
 
 <div align="center">
-  <img src="assets/px/bamboo.svg?v=3" width="170" alt="Bamboo grove in the wind">
+  <img src="assets/px/bamboo.svg?v=4" width="170" alt="Bamboo grove in the wind">
 </div>
 
 <h3>
@@ -108,7 +108,7 @@
 ---
 
 <div align="center">
-  <img src="assets/px/pond.svg?v=2" width="170" alt="Koi pond">
+  <img src="assets/px/pond.svg?v=3" width="170" alt="Koi pond">
 </div>
 
 <h3>
