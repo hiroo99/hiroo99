@@ -76,7 +76,7 @@
 ---
 
 <div align="center">
-  <img src="assets/px/bamboo.svg?v=2" width="170" alt="Bamboo grove in the wind">
+  <img src="assets/px/bamboo.svg?v=3" width="170" alt="Bamboo grove in the wind">
 </div>
 
 <h3>
